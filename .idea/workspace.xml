@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ab29d76-6a15-4a66-8959-d8e2bd98dced" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/List-ArrayList/ArrayListIteratorExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/List-ArrayList/ArrayVsArrayList.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/List-ArrayList/LastCharComparator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/List-ArrayList/Student.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="8ab29d76-6a15-4a66-8959-d8e2bd98dced" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
